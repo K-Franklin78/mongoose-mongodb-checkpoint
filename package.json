@@ -1,0 +1,25 @@
+{
+  "name": "mongoose-mongodb-checkpoint",
+  "version": "1.0.0",
+  "description": "Mongoose & MongoDB checkpoint project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "mongoose",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^latest",
+    "dotenv": "^latest",
+    "express": "^latest"
+  },
+  "devDependencies": {
+    "nodemon": "^latest"
+  }
+}
